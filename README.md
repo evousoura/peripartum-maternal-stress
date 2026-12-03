@@ -6,7 +6,7 @@ Interactive GitHub Pages network built from the supplied PROM classification tab
 
 - Each node is one PROM row.
 - Node size represents the `Included record count` in the source table.
-- Node colour represents the Stage 1 stress construct.
+- Node colour represents the stress conceptualization.
 - A link joins two PROMs when their `Included records (author–year)` lists share at least one identifier.
 - Link thickness represents the number of shared author–year records.
 
